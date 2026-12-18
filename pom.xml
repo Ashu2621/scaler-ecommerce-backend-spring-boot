@@ -21,7 +21,7 @@
         <java.version>17</java.version>
         <spring-cloud.version>2025.1.2</spring-cloud.version>
         <stripe.version>33.1.1</stripe.version>
-        <springdoc.version>3.0.0</springdoc.version>
+        <springdoc.version>3.3.0</springdoc.version>
     </properties>
 
     <dependencyManagement>
